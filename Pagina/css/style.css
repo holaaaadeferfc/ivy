@@ -1,0 +1,478 @@
+body {
+  background-image: url('../img/fondo.jpg'); 
+  background-size: cover;      
+  background-repeat: no-repeat;
+  background-position: center;  
+  background-attachment: fixed; 
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  box-shadow: 0 20px 80px rgb(201, 60, 36);
+  border-radius: 20px;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgb(0, 0, 0);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #4d4d4d;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+nav a:hover {
+  background-color: rgb(199, 22, 22);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+  font-size: 28px;
+}
+
+.logo img {
+    height: 70px;
+    margin-right: 10px;
+    border-radius: 20px;
+}
+
+.titulo{
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  color: #ff0000;
+  box-shadow: 20px 20px 30px #000;
+  font-size: 100px;
+  animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+  0% { transform: translate(1px, 1px); }
+  25% { transform: translate(-1px, 2px); }
+  50% { transform: translate(-2px, -1px); }
+  75% { transform: translate(2px, 1px); }
+  100% { transform: translate(1px, -2px); }
+}
+
+.T {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  gap: 20px;
+  background: radial-gradient(circle at center, #0a0a0a, #000000);
+  color: white;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.texto-t {
+  flex: 2;
+  font-size: 19px;
+  text-align: left;
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+ @keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.subtitulo {
+ font-family: "Metal Mania", system-ui;
+ font-weight: 400;
+ font-style: normal;
+ font-size: 56px;
+ text-align: center;
+ color: #ff0000; 
+ text-transform: uppercase;
+ letter-spacing: 3px;
+ text-shadow:
+ 0 0 5px #ff0000,
+ 0 0 10px #ff0000,
+ 0 0 20px #ff0000,
+ 0 0 40px #ff0000;
+ animation: glitch 2s infinite, flicker 1.5s infinite;
+}
+
+
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow:
+      2px 2px red,
+      -2px -2px rgb(0, 0, 0);
+  }
+  20% {
+    text-shadow:
+      -2px -2px red,
+      2px 2px  rgb(0, 0, 0);
+  }
+  40% {
+    text-shadow:
+      2px -2px red,
+      -2px 2px rgb(0, 0, 0);
+  }
+  60% {
+    text-shadow:
+      -2px 2px red,
+      2px -2px rgb(0, 0, 0);
+  }
+  80% {
+    text-shadow:
+      2px 2px red,
+      -2px -2px rgb(0, 0, 0);
+  }
+  100% {
+    text-shadow:
+      0 0 5px #2c2626,
+      0 0 10px #2c2626,
+      0 0 20px #2c2626,
+      0 0 40px #2c2626;
+  }
+}
+
+
+.boton-trailer {
+  padding: 12px 24px;
+  background-color: crimson;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: 0.3s;
+  display: inline-block;
+  opacity: 0;
+  margin-top: 15px;
+  animation: fadeIn 2s ease-in-out 2s forwards;
+}
+
+.boton-trailer:hover {
+  background-color: darkred;
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.poster img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px crimson;
+  opacity: 0;
+  transform: translateX(100px);
+  animation: slideIn 2s ease-in-out 1.5s forwards;
+}
+
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.personajes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.prsnj {
+  background-color: rgba(20, 20, 20, 0.9);
+  border: 2px solid #e50914;
+  border-radius: 12px;
+  width: 220px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+        filter: blur(5px);
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+        filter: blur(0);
+    }
+}
+
+.prsnj:nth-child(1) { animation-delay: 0.2s; }
+.prsnj:nth-child(2) { animation-delay: 0.4s; }
+.prsnj:nth-child(3) { animation-delay: 0.6s; }
+.prsnj:nth-child(4) { animation-delay: 0.8s; }
+.prsnj:nth-child(5) { animation-delay: 1s; }
+.prsnj:nth-child(6) { animation-delay: 1.2s; }
+.prsnj:nth-child(7) { animation-delay: 1.4s; }
+.prsnj:nth-child(8) { animation-delay: 1.6s; }
+
+.prsnj:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(229, 9, 20, 0.9);
+}
+
+.prsnj img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.prsnj:hover img {
+  transform: scale(1.08);
+}
+
+.prsnj h3 {
+  color: #e50914;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.prsnj p {
+  font-size: 20px;
+  color: #ccc;
+}
+
+.temporadas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Tarjeta base */
+.temp {
+  background-color: #1f1f1f;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+  border: 2px solid transparent;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border 0.4s ease;
+  animation: portalIn 1s ease forwards;
+  animation-fill-mode: forwards; 
+  opacity: 0;
+}
+
+.temp img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.temp h3 {
+  color: red;
+  font-size: 30px;
+  margin: 10px 0 5px;
+  text-shadow: 0 0 5px red, 0 0 10px rgba(255,0,0,0.6), 0 0 20px rgba(255,0,0,0.4);
+}
+
+.temp p {
+  color: #ccc;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.temp:hover {
+  transform: scale(1.07) rotate(-1deg);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
+  border: 2px solid red;
+}
+
+@keyframes portalIn {
+    0% {
+        transform: scale(0.5) rotateY(90deg);
+        filter: blur(8px);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.05) rotateY(-10deg);
+        filter: blur(2px);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1) rotateY(0);
+        filter: blur(0);
+        opacity: 1;
+    }
+}
+
+.temp:nth-child(1) { animation-delay: 0s; }
+.temp:nth-child(2) { animation-delay: 0.3s; }
+.temp:nth-child(3) { animation-delay: 0.6s; }
+.temp:nth-child(4) { animation-delay: 0.9s; }
+
+
+.CRSD {
+  display: flex;
+  justify-content: center; 
+  gap: 20px; 
+  padding: 20px;
+  font-size: 20px;
+}
+
+.curiosidad {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 15px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.curiosidad:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(255, 0, 0, 1);
+}
+
+.curiosidad h3 {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.pie-pagina {
+  background-color: #000; 
+  color: #ff0000; 
+  text-align: center;
+  padding: 20px ;
+  font-family: "Metal Mania", cursive;
+  letter-spacing: 2px;
+  border-top: 2px solid #ff0000; 
+  box-shadow: 0 -2px 10px rgba(255, 0, 0, 0.5); 
+}
+
+.pie-pagina p {
+  margin: 0;
+  font-size: 24px;
+}
+
+
+
+
+
+
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 10px 5px;
+  }
+
+  .titulo {
+    font-size: 60px;
+  }
+
+  .T {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .poster img {
+    max-width: 80%;
+    margin: auto;
+  }
+
+  .personajes, .temporadas, .CRSD {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .prsnj, .temp, .curiosidad {
+    width: 90%;
+  }
+}
+
+/* Celulares pequeños */
+@media (max-width: 480px) {
+  .titulo {
+    font-size: 40px;
+    padding: 5px;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .subtitulo {
+    font-size: 32px;
+  }
+
+  .texto-t {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .boton-trailer {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .pie-pagina p {
+    font-size: 16px;
+  }
+}
+
+
